@@ -1,3 +1,5 @@
+![Shirasu Azusa wallpaper preview](assets/loading.jpg)
+
 # Shirasu Azusa
 
 A Blue Archive web wallpaper for Wallpaper Engine.
